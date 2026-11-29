@@ -643,3 +643,6 @@ docs/                    see docs/README.md
 `docs/RUNBOOK.md` for running and operating it, `docs/DECISIONS.md` for why the
 code is shaped the way it is, and `EDITING.md` at the root if you are here to
 change what things look like.
+
+## 2026-11-29 git sweep
+- Git sweep 2026-11-29 (studio seat): all pending work committed + pushed; .gitignore extended. .claude/settings.local.json gitignored.
